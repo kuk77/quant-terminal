@@ -1,0 +1,7 @@
+[Unit]
+Description=Quant Terminal: start the daily Kaggle run
+[Service]
+Type=oneshot
+ExecStart=__APP_DIR__/vps/start_run.sh
+StandardOutput=append:/var/log/quant-terminal.log
+StandardError=append:/var/log/quant-terminal.log

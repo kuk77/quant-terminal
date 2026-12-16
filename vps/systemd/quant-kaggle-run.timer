@@ -1,0 +1,6 @@
+[Unit]
+Description=Quant Terminal: start the Kaggle run 15 min after the US close
+[Timer]
+OnCalendar=Mon..Fri 16:15 America/New_York
+[Install]
+WantedBy=timers.target

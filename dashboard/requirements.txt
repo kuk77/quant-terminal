@@ -1,0 +1,8 @@
+pandas>=2.0
+numpy
+pyarrow
+plotly
+matplotlib
+reportlab
+pandas_market_calendars
+kaggle>=1.7

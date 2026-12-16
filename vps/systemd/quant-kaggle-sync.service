@@ -1,0 +1,7 @@
+[Unit]
+Description=Quant Terminal: load the Kaggle results and rebuild the site
+[Service]
+Type=oneshot
+ExecStart=__APP_DIR__/vps/sync.sh
+StandardOutput=append:/var/log/quant-terminal.log
+StandardError=append:/var/log/quant-terminal.log

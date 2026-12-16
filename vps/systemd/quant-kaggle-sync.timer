@@ -1,0 +1,6 @@
+[Unit]
+Description=Quant Terminal: load results 1 hour after the run starts
+[Timer]
+OnCalendar=Mon..Fri 17:15 America/New_York
+[Install]
+WantedBy=timers.target

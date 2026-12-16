@@ -1,0 +1,13 @@
+# secrets and server-only files
+.env
+kaggle.json
+keys/
+*.pem
+
+# generated
+venv/
+__pycache__/
+*.pyc
+site/
+state/
+data/Quant_Dashboard_Data/
